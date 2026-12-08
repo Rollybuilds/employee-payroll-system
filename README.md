@@ -105,11 +105,9 @@ The data is saved and the program closes.
 
 ## Project files
 
-```
 employee_payroll_system/
 ├── employee_payroll_system.py   # main program
 ├── employees.csv                # saved employee records
 ├── payslips.txt                 # generated payslips
 ├── screenshots/                 # output screenshots
 └── README.md                    # project documentation
-```
